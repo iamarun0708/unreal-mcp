@@ -1,0 +1,22 @@
+{
+  "name": "unreal-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server connecting Antigravity AI / Claude Desktop to Unreal Engine 5 with multi-LLM support",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev:server": "node --watch server.js",
+    "mcp": "node mcp-server.js",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
